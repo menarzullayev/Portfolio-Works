@@ -1,0 +1,8 @@
+{
+    "name": "portfolio-works",
+    "scripts": {
+        "scss":   "npx sass assets/css/style.scss assets/css/style.min.css --style=compressed --no-source-map",
+        "serve":  "npx serve . -p 8069",
+        "deploy": "npx wrangler pages deploy . --project-name=portfolio-works --branch=main"
+    }
+}
